@@ -1,0 +1,663 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+/* Reseteo */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------------------------ */
+
+/* General */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin: 0;
+    font-family: 'Merriweather Sans';
+    background-color:#cfd8e3;
+}
+
+/* Titulos, parrafos, enlaces */
+
+h1,h2,h3,h4,h5{
+    font-family: 'Roboto';
+}
+
+a{
+    text-decoration: none;
+    color:white
+}
+
+.titulos{
+    color: #22313f;
+    text-decoration: underline;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.titulos2{
+    font-weight: bold;
+    font-size:20px;
+    color: black;
+}
+
+.parrafos{
+    color: black;
+    font-size: 17px;
+}
+
+/* ------------------------ */
+
+/* Header */
+
+header{
+    display: flex;
+    background-color: #22313f;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px;
+    height: 110px;
+}
+
+nav a{
+    font-weight: 600;
+    padding-right: 20px;
+}
+
+nav a:hover{
+    color: lightblue;
+    text-decoration: underline;
+}
+
+/* --------------------------- */
+
+
+/* Main */
+
+main{
+    padding: 20px;
+}
+
+/* ------------------------------- */
+
+/* -----------------Main - Inicio----------------- */
+
+#inicio{
+    display: flex;
+    padding-left: 4px;
+    padding-right: 20px;
+    margin: 20px auto;
+    text-align: center;
+    align-items: center;
+    color: #22313f;
+}
+
+/* --------------------------------------------------- */
+
+/* -----------------Main - Sobre mi----------------- */
+
+.contenedorSobreMi{
+    display: flex;
+    background-color: #f4f7fa;
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    color: #22313f;
+    align-items: center;
+    gap: 20px;
+} 
+
+.contenedorSobreMi img{
+    max-width: 200px;
+    border-radius: 12px;
+}
+
+.contenedorSobreMi p{
+    flex:1;
+    line-height: 1.5;
+}
+
+/* --------------------------------------------------- */
+
+/* -----------------Main - Proyectos----------------- */
+
+.proyecto{
+    background: #ffffff;
+    border: 1px solid #e6edf3;
+    border-radius: 12px;
+    padding: 14px 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.06);
+    margin-bottom: 14px;
+    
+}
+
+.proyecto ul {
+    list-style-position: inside;
+    margin: 10px 0;
+    padding-left: 0; 
+}   
+
+
+
+/* -----------------Proyecto - Aplicacion Web----------------- */
+
+#proyWeb:not([hidden]){
+    display: flex;
+    width: 100%;
+    gap:100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.Funcionalidades{
+    display: block;
+    text-align: left;
+    align-items:flex-start;
+    margin-top: 10px;
+}
+
+#proyWeb img{
+    display: block;
+    border-radius: 12px;
+    margin-right: 0;
+    margin-left: auto;
+    align-items: center;
+    width: 45%;
+}
+
+/* --------------------------------------------------- */
+
+
+/* -----------------Proyecto - ZION Tazas----------------- */
+
+#proyZion:not([hidden]){
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+
+#proyZion .zionContenedor img{
+    max-width: 30%;
+    margin-top: 20px;
+    display: block;
+    justify-self: center;
+}
+
+
+#proyZion .imagenZion img{
+    max-width: 250px;
+    margin-right: 40px;
+    width: 60%;
+    border-radius: 12px;
+}
+
+#proyZion .imagenZion #img0{
+    margin: 0;
+}
+
+/* -------------------------------------------------- */
+
+/* -----------------Proyecto - Aplicacion Gimnasio----------------- */
+
+#proyGym:not([hidden]){
+    display: flex;
+    justify-content: space-between;
+}
+
+#proyGym img{
+    max-width: 450px;
+    width: 45%;
+    margin-right: 100px;
+}
+/* -------------------------------------------------- */
+/* -------------------------------------------------- */
+
+/* -----------------Main - Contacto----------------- */
+
+#contacto{
+    background: #ffffff;
+    border: 1px solid #e6edf3;
+    border-radius: 12px;
+    padding: 14px 16px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.06);
+    margin-bottom: 14px;
+}
+
+/* -----------------Contacto - Formulario----------------- */
+
+form{
+    display: flex;
+    background-color:#cfd8e3;
+    color:#22313f;
+    border-radius: 12px;
+    width: 100%;
+    padding: 20px 30px;
+    align-items: center;
+    text-align: center;
+    max-width: 500px;
+    flex-direction: column;
+    gap: 9px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.06);
+}
+
+form label{
+    font-weight: 600;
+    font-size:  17px;
+    color: #22313f;
+    margin-bottom: 4px;
+    background-color: #e0eef7 ;
+    border-radius: 8px;
+    padding: 10px 12px;
+    width: 100%;
+    
+    
+}
+
+form input{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+form textarea{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+#enviar, #reiniciar{
+    background-color: #22313f;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    display:inline-block;
+}
+
+#enviar:hover, #reiniciar:hover{
+    background-color:#3a4b5a;
+    color: white;
+    transform: translateY(-2px);
+}
+
+#botones{
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+/* -----------------Contendor Contacto----------------- */
+
+
+#contenedorContacto{
+    display:flex;
+    gap: 20px;
+    padding: 12px 20px;
+    justify-content: center;
+}
+
+#contenedorContacto a{
+    color: #22313f;
+    text-decoration: none;
+    
+}
+
+/* --------------------------------------------------- */
+
+/* -----------------Contenedor Redes----------------- */
+
+#contenedorRedes {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly; 
+    align-items: center;           
+    background-color: #cfd8e3;
+    color: #22313f;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px 35px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    gap: 14px;
+    min-height: 470px; 
+}
+
+
+#contenedorRedes h3 {
+    margin-bottom: 6px;   
+}
+
+#contenedorRedes p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+
+#contenedorRedes ul {
+    list-style: none;
+    margin: 10px 0 14px 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 10px;           
+}
+
+#contenedorRedes li {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 4px;
+}
+
+#contenedorRedes li i {
+    font-size: 18px;
+    color: #22313f;
+}
+
+
+.cvLink {
+    color: #22313f;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s;
+}
+.cvLink:hover {
+    border-bottom: 2px solid #22313f;
+}
+
+
+#wsp,
+#ig {
+    background-color: #22313f;
+    color: white !important;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    width: 100%;
+    max-width: 250px;
+}
+
+#wsp:hover,
+#ig:hover {
+    background-color: #3a4b5a;
+    transform: translateY(-2px);
+}
+
+#ig {
+    margin-top: 8px;
+}
+
+/* --------------------------------------------------- */
+
+/* -----------------Main - Referencias----------------- */
+
+#referencias {
+    background: #f4f7fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 40px;
+    color: #22313f;
+}
+
+.referencia {
+    background: #ffffff;
+    border: 1px solid #e6edf3;
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.06);
+    margin-bottom: 20px;
+    margin-top: 0   ;
+}
+
+.referencia h3 {
+    font-size: 18px;
+    color: #22313f;
+    margin-bottom: 6px;
+}
+
+.referencia p {
+    margin: 4px 0;
+    font-size: 15px;
+}
+
+.referencia a {
+    color: #1e88e5;
+    text-decoration: none;
+}
+
+.referencia a:hover {
+    text-decoration: underline;
+}
+
+.referencia blockquote {
+    font-style: italic;
+    background-color: #e9f1f6;
+    border-left: 4px solid #22313f;
+    margin-top: 8px;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: #111;
+    line-height: 1.5;
+}
+
+/* --------------------------------------------------- */
+
+/* -----------------Funcionalidades----------------- */
+
+.btnArriba{                 /*Boton para volver arriba */
+    color:white;
+    background-color: #22313f;
+    right: 20px;
+    padding: 20px;
+    position: fixed;
+    cursor: pointer;
+    bottom: 20px;
+    border-radius: 100%;
+    border: 1px white;
+    transform: translateY(100px);
+    transition: 0.3s;
+    border: 1px solid white;
+} 
+
+.btnArriba-On{
+    transform: translateY(0);
+}
+
+.mostrar-ocultar{          /*  Menu desplegable proyectos */
+    display: flex;
+    width: 100%;
+    text-align: left;
+    margin: 12px 0 6px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #cfd8e3;
+    background: #f4f7fa;
+    color: #22313f;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, transform .05s ease;
+    font-size:medium;
+}
+.mostrar-ocultar:hover{ 
+    background:#e9f1f6; 
+}
+.mostrar-ocultar[aria-expanded="true"]{ 
+    background:#e0eef7; 
+}
+
+
+/* --------------------------------------------------- */
+
+/* -----------------Footer----------------- */
+
+footer{
+    display: flex;
+    
+    flex-direction: column;
+    background-color: #22313f;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    color: white;
+    height: 100px;
+}
+
+/* --------------------------------------- */
+
+/* -----------------Responsive - Telefonos----------------- */
+
+@media (max-width: 768px) {
+    
+    *{
+        font-size: medium;
+    }
+
+    /* -----------------Titulos----------------- */
+    .titulos{
+        font-size: larger;
+    }
+
+    /* -----------------Header----------------- */
+
+    #portfolio{
+        font-size: 11px;
+    }
+
+    nav a{
+        font-size: 11px;
+    }
+
+    /* --------------------------------------------------- */
+    
+    /* -----------------Sobre mi----------------- */
+
+    .contenedorSobreMi{
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    /* --------------------------------------------------- */
+
+    /* -----------------Proyecto----------------- */
+
+    .proyecto{
+        width: 100%;
+    }
+
+    /* -----------------Proyectos - Aplicacion Web----------------- */
+    
+    #proyWeb:not([hidden]){
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    #proyWeb img{
+        width: 100%;
+    }
+    
+    /* -----------------Proyectos - Zion tazas----------------- */
+
+    #proyZion:not([hidden]) {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    #proyZion #logo{
+        max-width: 30%;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        
+    }
+
+
+    #proyZion .imagenZion img{
+        display: flex;
+        justify-content: space-between;
+        max-width: 150px;
+        width: 100%;
+    }
+
+    #proyZion .zionContenedor img,
+    #proyZion .imagenZion img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+    }
+
+    /* -----------------Proyectos - Gimnasio----------------- */
+    
+    #proyGym:not([hidden]){
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    #proyGym img{
+        max-width: 200px;
+        width: 100%;
+    }
+
+    /* -----------------Contacto----------------- */
+
+    #contenedorContacto{
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 12px 20px;
+        justify-content: center;
+    }
+
+    form{
+        max-width: 100%;
+        width: 100%;
+    }
+
+    #contenedorRedes{
+        max-width: 100%;
+        width: 100%;
+        padding: 20px;
+    }
+    
+
+}
+
+
+/* --------------------------------------------- */

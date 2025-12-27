@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/b02f3fd525.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    
+    <header>
+
+        <h1 id="portfolio"><a href="#portfolio">Mi portfolio</a></h1>
+        <nav>
+            <a href="#sobreMi">Sobre Mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#referencias">Referencias</a>
+        </nav>
+    </header>
+    
+    <main>
+
+        <section id="inicio"> 
+            <h1>Alejo Savall - Estudiante de Lic. en Ciencias de la Computación</h1>
+
+        </section>
+
+        
+        <section id="sobreMi">
+            <h2 class="titulos">Sobre mí</h2>
+            <div class="contenedorSobreMi">
+                <img id="Alejo" src="Imagenes/FotoAlejo.jpg" width="300" alt="Foto personal">
+                <p >
+                    Tengo 20 años, vivo en Argentina y soy un entusiasta de la programación. <br>
+                    Actualmente los lenguajes que manejo son C++ y Python con bastante solidez. Además me encuentro estudiando HTML y JavaScript. <br>
+                    Me gusta aprender cosas nuevas y siempre estoy dispuesto a ayudar a los demás. <br>
+                    Me considero una persona responsable, organizada y con muchas ganas de crecer profesionalmente. <br>
+                </p>
+            </div>
+        
+        </section>
+        
+        <section id="proyectos">
+            
+            <h2 class="titulos">Mis proyectos</h2>
+            <button class="mostrar-ocultar" data-target="proyWeb" aria-expanded="false">
+                Mostrar / Ocultar — Sistema Web de horarios
+            </button>
+            
+            <article id="proyWeb" class="proyecto" hidden>
+                <div class="ContenedorTexto">
+                    <h3 class="titulos2">Sistema Web de registro y control de horarios laborales</h3>
+                    <p class="parrafos">
+                        Desarrollé una aplicación web en Flask (Python) que permite gestionar el control horario de trabajadores. <br>
+                        El sistema cuenta con un registro de empleados y ofrece funcionalidades para:
+                    </p>
+                    <div class="Funcionalidades">
+                        <h4>Funcionalidades:</h4>
+                        <ul>
+                            <li>Ingreso: los empleados pueden registrar su hora de entrada validando legajo y DNI.</li>
+                            <li>Salida: se confirma la hora de salida del trabajador y se guarda en la base de datos.</li>
+                            <li>Informes: se pueden consultar registros de asistencia en un rango de fechas para cada empleado.</li>
+                            <li>Validaciones: se muestran mensajes de error si se intenta registrar más de una entrada/salida en el mismo día <br> o si los datos no coinciden.</li>
+                        </ul>
+                        <h4>Tecnologías y aprendizajes:</h4>
+                    </div>
+                    <div class="arquitectura">
+                        <p class="parrafos">La aplicación implementa arquitectura MVC, usando:</p>
+
+                        <ul>    
+                            <li>Flask + SQLAlchemy para la lógica y persistencia de datos en SQLite.</li>
+                            <li>Templates HTML + Jinja2 para la presentación.</li>
+                            <li>Buenas prácticas de Programación Orientada a Objetos (modelos trabajador y registrohorario).</li>
+                            <li>Este proyecto me permitió reforzar conceptos de manejo de rutas, validaciones de formularios, <br>ORM, y separación de responsabilidades en aplicaciones web.</li>
+                        </ul>
+                    </div>
+                </div>
+                <img src="Imagenes/aplicacionWeb.png" alt="Aplicacion Web" width="600">
+            </article>
+
+            <button class="mostrar-ocultar" data-target="proyZion" aria-expanded="false">
+                Mostrar / Ocultar — Zion (tazas personalizadas)
+            </button>
+            
+            <article id="proyZion" class="proyecto" hidden>
+
+                <div class="zionContenedor">
+                    <h3 class="titulos2">Zion — Tazas personalizadas con sublimación</h3>
+                    <p>Emprendimiento personal en el que diseño y comercializo tazas y mates personalizados.</p>
+                    <p>Utilizo técnicas de sublimación y grabado láser para crear productos únicos, orientados a regalos, eventos y pedidos especiales.</p>
+                    <p>Además de la producción, gestiono la marca en redes sociales (Instagram/Facebook), la atención a clientes y la logística de ventas, <br> lo que me ha permitido desarrollar habilidades en diseño, marketing digital y administración de un negocio real.</p>
+                    <img src="Imagenes/logoZion.png" alt="logoZion" id="logo">
+                </div>
+                <div class="imagenZion">
+                    <img src="Imagenes/Taza1.jpg" alt="taza personalizada 1" id="img0">
+                    <img src="Imagenes/Taza2.jpg" alt="taza personalizada 2">
+                </div>
+            
+            </article>
+            
+            <button class="mostrar-ocultar" data-target="proyGym" aria-expanded="false">
+                Mostrar / Ocultar — Sistema gimnasio NFC
+            </button>
+
+            <article id="proyGym" class="proyecto" hidden>
+                <div class="textoGym">
+                    <h3 class="titulos2">Sistema de gestión para gimnasio con control de clientes y accesos NFC</h3>
+                    <p class="parrafos">El sistema permite:</p>
+                    <ul>
+                        <li>Registrar y administrar clientes.</li>
+                        <li>Controlar pagos y cuotas de cada socio.</li>
+                        <li>Gestionar accesos mediante Arduino + tarjetas NFC, vinculando el legajo del cliente con su estado de cuenta.</li>
+                    </ul>
+                    <p class="parrafos">Este proyecto combina programación con bases de datos, interacción con hardware y conceptos de control de <br> acceso físico, brintegrando software y electrónica en una solución práctica.</p>
+                </div>
+                <img src="Imagenes/aplicacionGim.png" alt="aplicacion gimnasio">
+            
+            </article>
+        
+        </section>
+        <h2 class="titulos">Contactame</h2>
+        <section id="contacto">
+            
+            <p class="parrafos">Si deseas ponerte en contacto conmigo, colaborar o simplemente charlar, podes hacerlo a traves de:</p><br>
+            <h3 class="titulos2">Deja tu mensaje:</h3> <br>
+            <div id="contenedorContacto">             
+                <form action="mailto:savallalejo34@gmail.com" method="post" enctype="text/plain" id="formulario">
+
+                    <label for="nombre">Nombre y Apellido:</label>
+                    <input type="text" name="nombre" id="nom" placeholder="Ej: Alejo Savall" required>
+                    <br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="gm" placeholder="Ej: savallalejo34@gmail.com" required>
+                    <br>
+                    
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea name="mensaje" id="msj" rows="5" placeholder="Ej: Que buena pagina bro" required></textarea>
+                    
+                    <div id="botones">
+                        <input type="submit" name="Enviar" id="enviar">
+                        <input type="reset" name="Borrar" id="reiniciar">
+                    
+                    </div>
+                
+                </form>
+                <aside id="contenedorRedes" role="region" aria-label="Contacto directo">
+                    <h3>¿Deseás contactarme de manera directa?</h3>
+                    <p class="sub">Podés contactarme por Instagram o WhatsApp.</p>
+
+                    <ul class="info">
+                        <li><i class="fa-solid fa-location-dot"></i> San Juan, Argentina</li>
+                        <li><i class="fa-regular fa-clock"></i> Horario: Lun–Vie 9–20 h</li>
+                        <li>
+                        <i class="fa-solid fa-file-arrow-down"></i>
+                        <a class="cvLink" href="https://drive.google.com/uc?export=download&id=1OOrGIfnRPm_nZlbAfclda9ecsMVljSpJ" target="_blank" rel="noopener">
+                            Descargar CV
+                        </a>
+                        </li>
+                    </ul>
+                    <a id="wsp" class="btn" href="https://wa.me/5492645579898?text=Hola%20Alejo%2C%20vi%20tu%20portfolio" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-whatsapp"></i> Escribime por WhatsApp
+                    </a>
+                    <a id="ig" class="btn btn--ghost" href="https://instagram.com/tuusuario" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i> Escribime por Instagram
+                    </a>
+
+                </aside>
+            </div>
+
+        </section>
+
+        <section>
+            <h2 class="titulos">Referencias profesionales</h2>
+            <div id="referencias">
+                <article class="referencia">
+                    <h3>Profesor Universitario — Facultad de Ciencias Exactas, Físicas y Naturales</h3>
+                    <p><strong>Nombre:</strong> Lic. Marcelo Mondre</p>
+                    <p><strong>Cargo:</strong> Docente de Programación Orientada a Objetos</p>
+                    <p><strong>Correo:</strong> <a href="mailto:marcemondre@unsj.edu.ar">marcemondre@unsj.edu.ar</a></p>
+                    <blockquote>“Alejo demostró un sólido dominio de Python y una gran capacidad para aplicar conceptos de Programación Orientada a Objetos en proyectos prácticos. Se destacó especialmente por su iniciativa en desarrollar un sistema web funcional fuera del aula.”</blockquote>
+                </article>
+
+                <article class="referencia">
+                    <h3>Ingeniero certificado — Senior en multiples empresas Argentinas</h3>
+                    <p><strong>Nombre:</strong> Ing. Sofía Torres</p>
+                    <p><strong>Cargo:</strong> Desarrollo de sistemas funcionales en Microsoft</p>
+                    <p><strong>Correo:</strong> <a href="mailto:storres@unsj.edu.ar">storres@unsj.edu.ar</a></p>
+                    <blockquote>“Tuve el agrado de supervisar su trabajo en un proyecto con Flask y SQLAlchemy. Alejo mostró habilidades técnicas destacadas, organización y buena comprensión de arquitecturas MVC, además de un excelente trabajo en equipo.”</blockquote>
+                </article>
+
+                <article class="referencia">
+                    <h3>Referencia Laboral — Emprendimiento “Zion Sublimaciones”</h3>
+                    <p><strong>Nombre:</strong> Baltazar Vivares</p>
+                    <p><strong>Cargo:</strong> ExColaborador comercial y socio en producción</p>
+                    <p><strong>Correo:</strong> <a href="mailto:baltavivares@gmail.com">baltavivares@gmail.com</a></p>
+                    <blockquote>“Alejo se encargó del diseño, digitalización y gestión de pedidos en línea. Su compromiso y responsabilidad fueron claves para mantener un flujo de trabajo ordenado y ofrecer productos personalizados con calidad profesional.”</blockquote>
+                </article>
+
+                <article class="referencia">
+                    <h3>Proyecto Integrador — Sistema de control NFC para gimnasio</h3>
+                    <p><strong>Nombre:</strong> Ing. Laura Pérez</p>
+                    <p><strong>Cargo:</strong> Coordinadora de proyectos tecnológicos</p>
+                    <p><strong>Correo:</strong> <a href="mailto:lperez@tecnosoluciones.com.ar">lperez@tecnosoluciones.com.ar</a></p>
+                    <blockquote>“Alejo participó en el desarrollo de un sistema de acceso con Arduino y base de datos, mostrando iniciativa, autonomía y capacidad para integrar software con hardware. Su enfoque práctico y atención al detalle fueron notables.”</blockquote>
+                </article>
+            </div>
+        </section> 
+
+    </main>
+
+
+
+    <button class="btnArriba" id="btnArriba"><i class="fa-regular fa-circle-up"></i></button>
+
+    <footer>
+
+        <a id="clickInicio" href="#">↑ Volver arriba</a><br>
+        <p id="derechos">© Todos los derechos reservados 2025 Alejo Savall</p>
+        <p id="fecha">Fecha actual:</p>
+
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
